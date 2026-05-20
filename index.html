@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Massage Studio</title>
+
+    <link rel="stylesheet" href="index.css">
+
+</head>
+
+
+
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            Massage Studio
+        </div>
+
+        <nav>
+
+            <a href="#" onclick="scrollToTop()">
+
+                Главная
+
+            </a>
+
+            <a href="#" onclick="scrollToBooking()">
+
+                Услуги
+
+            </a>
+
+            <a href="#" onclick="scrollToAbout()">
+
+                О нас
+
+            </a>
+
+            <a href="#" onclick="scrollToContacts()">
+
+                Контакты
+
+            </a>
+
+        </nav>
+    </header>
+
+    <section class="hero" id="top">
+
+        <h1>
+            Профессиональный массаж
+        </h1>
+
+        <p>
+            Расслабление • Восстановление • Здоровье
+        </p>
+
+        <button class="btn">
+            Записаться
+        </button>
+
+    </section>
+
+    <section class="services">
+
+        <h2>Наши услуги</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Классический массаж</h3>
+
+                <p>
+                    Расслабляющий массаж
+                    для снятия напряжения
+                    и улучшения самочувствия.
+                </p>
+
+                <div class="price">
+                    120 zł
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Relax massage</h3>
+
+                <p>
+                    Полное расслабление
+                    тела и восстановление
+                    внутреннего баланса.
+                </p>
+
+                <div class="price">
+                    130 zł
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Спортивный массаж</h3>
+
+                <p>
+                    Для восстановления мышц
+                    после тренировок
+                    и физической нагрузки.
+                </p>
+
+                <div class="price">
+                    150 zł
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>О нас</h2>
+
+        <p>
+            Мы предоставляем профессиональные
+            услуги массажа с индивидуальным
+            подходом к каждому клиенту.
+            Используем качественные масла,
+            современные техники и создаём
+            атмосферу полного расслабления.
+        </p>
+
+    </section>
+
+    <section class="booking" id="booking">
+
+        <h2>Запись на сеанс</h2>
+
+        <form id="bookingForm">
+
+            <input type="text" id="name" placeholder="Ваше имя" required>
+
+            <input type="text" id="phone" placeholder="Телефон" required>
+
+            <select id="service">
+
+                <option>
+                    Классический массаж
+                </option>
+
+                <option>
+                    Relax massage
+                </option>
+
+                <option>
+                    Спортивный массаж
+                </option>
+
+            </select>
+
+            <input type="date" id="date" required>
+
+            <textarea rows="5" id="comment" placeholder="Комментарий">
+            </textarea>
+
+            <button type="submit" class="btn">
+
+                Записаться
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ТАБЛИЦА БАЗЫ ДАННЫХ -->
+
+    <section class="database">
+
+        <h2>
+            Записи клиентов
+        </h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Имя</th>
+                    <th>Телефон</th>
+                    <th>Услуга</th>
+                    <th>Дата</th>
+                    <th>Комментарий</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tableBody">
+
+            </tbody>
+
+        </table>
+
+        <button onclick="clearDatabase()" class="btn">
+
+            Очистить базу
+
+        </button>
+
+    </section>
+
+    <footer id="contacts">
+
+        <p>
+            © 2026 Massage Studio ______________________________________________________________ Контакты +48 123 456 789
+        </p>
+
+    </footer>
+
+    <script src="index.js"> </script>
+</body>
+
+</html>
